@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+members = ["crates/vx-core", "crates/vx-data", "crates/vx-api"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
